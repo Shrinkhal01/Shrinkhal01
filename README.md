@@ -42,18 +42,12 @@ A 3D ResNet-18 fused with a tabular model, against a Random Forest, 5 seeds each
 
 <sub>Images: real LIDC-IDRI test cases (CC BY 3.0), good and bad. Research prototypes, not medical devices. Layer-by-layer diagrams on <a href="https://shrinkhal.in/work.html">shrinkhal.in/work</a>.</sub>
 
-### How the lung pipeline works
+## Skills
 
-```mermaid
-flowchart LR
-  A[Chest CT scan] --> B[Isolate<br/>1 mm voxels, lung mask]
-  B --> C[Nominate<br/>blob detector, 7 sizes]
-  C --> D[Discard<br/>3D CNN, 5 seeds]
-  D --> E[Explain<br/>occlusion maps]
-  D --> F[Rate<br/>FROC, CPM, bootstrap CI]
-```
-
-The blob detector reaches 96.9% of nodules, so no later stage can beat that ceiling; the CNN's job is to throw out the vessels.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+  <img src="assets/skills-light.svg" width="100%" alt="Skills. Languages: Python, Java, Bash. Machine learning and vision: PyTorch, TensorFlow, scikit-learn, OpenCV, ONNX Runtime, NumPy, pandas. Medical imaging: pydicom, NiBabel, LIDC-IDRI CT data. Operating systems: macOS, Ubuntu Linux, RHEL (RHCSA training). Tools and delivery: Git, GitHub Actions, Jupyter, Streamlit, Gradio, Matplotlib, pytest.">
+</picture>
 
 ## How I work
 
@@ -73,9 +67,4 @@ The blob detector reaches 96.9% of nodules, so no later stage can beat that ceil
 - **[Morphology on brain MRI](https://github.com/Shrinkhal01/2026-Medical-Image-Morphological-Processing-Using-Brain-MRI)**: Otsu threshold, erosion, dilation, opening and closing, with an in-browser demo
 - **[Real-time object detection](https://github.com/Shrinkhal01/2023-Real-time-Object-Detection-using-TensorFlow-and-OpenCV)** (2023): boxes objects in a live webcam feed with a pre-trained SSD MobileNet v3
 
-## Toolkit
-
-- **ML and vision**: Python, PyTorch, TensorFlow, scikit-learn, OpenCV, ONNX Runtime
-- **Systems**: Linux (Ubuntu, and RHEL with RHCSA training), Bash, Git, GitHub Actions
-
-<sub>Banner drawn as SVG in this repo, set in Geologica (SIL Open Font License, see <a href="assets/LICENSE-Geologica.txt">assets/LICENSE-Geologica.txt</a>).</sub>
+<sub>Banner and skills drawn as SVG in this repo, set in Geologica (SIL Open Font License, <a href="assets/LICENSE-Geologica.txt">licence</a>). Logos from Simple Icons (CC0).</sub>
