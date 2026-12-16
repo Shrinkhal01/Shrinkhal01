@@ -1,13 +1,23 @@
-# Hi, I'm Shrinkhal
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Shrinkhal. I build computer vision systems and test them until the numbers hold up. Medical imaging: 3D CNNs on chest CT scans. A chest CT drawn as points with a detected nodule boxed: 83.6% of nodules found at 1 false alarm per scan, on 135 unseen CT scans.">
+</picture>
 
-I build computer vision systems and test them until the numbers hold up.
-My strongest area is medical imaging: 3D CNNs on chest CT scans.
-
+<p align="center">
+<b><a href="https://shrinkhal.in">shrinkhal.in</a></b> &nbsp;|&nbsp; <a href="https://linkedin.com/in/shrinkhal-02761a2b0">LinkedIn</a> &nbsp;|&nbsp; <a href="mailto:me@shrinkhal.in">me@shrinkhal.in</a>
+<br/>
 Based in Karnataka, from Dehradun. Open to early-career computer vision and machine learning roles.
+</p>
 
-[shrinkhal.in](https://shrinkhal.in) | [LinkedIn](https://linkedin.com/in/shrinkhal-02761a2b0) | [me@shrinkhal.in](mailto:me@shrinkhal.in)
+## In 10 seconds
 
----
+| Project | What it does | Result on held-out data | Where it fails |
+|:--|:--|:--|:--|
+| **[Lung nodule detection](https://github.com/Shrinkhal01/2026-lung-nodule-detection)** | Finds nodules in full chest CT scans | **CPM 0.823** (95% CI 0.767 to 0.868). **83.6%** found at 1 false alarm per scan, on **135 unseen scans**, test set opened once | 3 to 6 mm nodules: 63% |
+| **[Hybrid explainable AI](https://github.com/Shrinkhal01/Hybrid-Explainable-AI-for-Pulmonary-Nodule-Malignancy-Classification-using-CT-Patches)** | Predicts whether radiologists rated a nodule malignant | **0.901 AUC** from the CT image alone. **Caught a label leak**: a Random Forest's 0.942 fell to 0.666 without it | Heat maps land on the nodule about half the time |
+| **[Accident detection](https://github.com/Shrinkhal01/2024-ML-Public-version)** (BTech, 2024) | Flags accident frames in video and sends an alert | About **82%** accuracy | |
+
+Every number above comes from a script in its repo.
 
 ## Featured work
 
@@ -16,35 +26,34 @@ Based in Karnataka, from Dehradun. Open to early-career computer vision and mach
 <td width="50%" valign="top">
 <a href="https://github.com/Shrinkhal01/2026-lung-nodule-detection"><img src="https://shrinkhal.in/assets/evidence/lung/real-hits.webp" width="100%" alt="Four real test CT patches, each next to its occlusion heat map sitting on the nodule"/></a>
 <h3><a href="https://github.com/Shrinkhal01/2026-lung-nodule-detection">Lung nodule detection</a></h3>
-Finds nodules in full chest CT scans.<br/>
-<b>83.6%</b> found at 1 false alarm per scan, on <b>135 unseen scans</b>.<br/>
-Weak spot: nodules under 6 mm.<br/><br/>
-<code>PyTorch</code> <code>3D CNN</code> <code>Occlusion maps</code>
+A blob detector nominates candidates, a 3D CNN (5-seed ensemble) rejects the vessels, and occlusion maps show where it looked.<br/><br/>
+With <b>no learning</b> the same pipeline scores CPM <b>0.058</b>; with the CNN, <b>0.823</b>. Released with a <a href="https://doi.org/10.5281/zenodo.24375373">Zenodo DOI</a>, trained weights, and a <code>predict.py</code> that reads a folder of DICOM slices.<br/><br/>
+<code>PyTorch</code> <code>3D CNN</code> <code>FROC</code> <code>Bootstrap CI</code>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Shrinkhal01/Hybrid-Explainable-AI-for-Pulmonary-Nodule-Malignancy-Classification-using-CT-Patches"><img src="https://shrinkhal.in/assets/evidence/hybrid/real-cases.webp" width="100%" alt="Four real test nodules: a true positive, a true negative, a missed cancer and a false alarm, each with its occlusion heat map"/></a>
 <h3><a href="https://github.com/Shrinkhal01/Hybrid-Explainable-AI-for-Pulmonary-Nodule-Malignancy-Classification-using-CT-Patches">Hybrid explainable AI</a></h3>
-Predicts whether radiologists rated a nodule malignant.<br/>
-<b>Caught a label leak</b>: 3 inputs were made by the same readers as the label. Without them: <b>0.901 AUC</b>.<br/>
-Weak spot: the heat maps land on the nodule about half the time.<br/><br/>
-<code>3D ResNet-18</code> <code>Occlusion maps</code> <code>Leakage test</code>
+A 3D ResNet-18 fused with a tabular model, against a Random Forest, 5 seeds each.<br/><br/>
+3 of its 15 inputs were ratings by the <b>same radiologists who gave the label</b>. Removing them showed the Random Forest was reading the answer key, while the deep models learn from the image. Every heat map is <b>scored</b> against where the nodule really is.<br/><br/>
+<code>3D ResNet-18</code> <code>Leakage test</code> <code>Occlusion maps</code>
 </td>
 </tr>
 </table>
 
-Real outputs and layer-by-layer diagrams for both: [shrinkhal.in/work](https://shrinkhal.in/work.html).
-Images are real LIDC-IDRI test cases (CC BY 3.0), good and bad. Research prototypes, not medical devices.
+<sub>Images: real LIDC-IDRI test cases (CC BY 3.0), good and bad. Research prototypes, not medical devices. Layer-by-layer diagrams on <a href="https://shrinkhal.in/work.html">shrinkhal.in/work</a>.</sub>
 
-## More projects
+### How the lung pipeline works
 
-- **[Morphology on brain MRI](https://github.com/Shrinkhal01/2026-Medical-Image-Morphological-Processing-Using-Brain-MRI)**: Otsu threshold, erosion, dilation, opening and closing, with an in-browser demo
-- **[Accident detection](https://github.com/Shrinkhal01/2024-ML-Public-version)** (BTech, 2024): flags accident frames in video and sends an alert; about **82%** accuracy
-- **[Real-time object detection](https://github.com/Shrinkhal01/2023-Real-time-Object-Detection-using-TensorFlow-and-OpenCV)** (2023): boxes objects in a live webcam feed with a pre-trained SSD MobileNet v3
+```mermaid
+flowchart LR
+  A[Chest CT scan] --> B[Isolate<br/>1 mm voxels, lung mask]
+  B --> C[Nominate<br/>blob detector, 7 sizes]
+  C --> D[Discard<br/>3D CNN, 5 seeds]
+  D --> E[Explain<br/>occlusion maps]
+  D --> F[Rate<br/>FROC, CPM, bootstrap CI]
+```
 
-## Right now
-
-- Tiny object detection in aerial images, where most objects are only a few pixels wide
-- Running detectors on the device itself: ONNX models in the browser, timed per stage
+The blob detector reaches 96.9% of nodules, so no later stage can beat that ceiling; the CNN's job is to throw out the vessels.
 
 ## How I work
 
@@ -54,7 +63,19 @@ Images are real LIDC-IDRI test cases (CC BY 3.0), good and bad. Research prototy
 - **Honest evaluation**: multi-seed runs and bootstrap confidence intervals
 - **Baselines first**: deep learning must beat a simple method by more than seed noise
 
+## Right now
+
+- Tiny object detection in aerial images, where most objects are only a few pixels wide
+- Running detectors on the device itself: ONNX models in the browser, timed per stage
+
+## More projects
+
+- **[Morphology on brain MRI](https://github.com/Shrinkhal01/2026-Medical-Image-Morphological-Processing-Using-Brain-MRI)**: Otsu threshold, erosion, dilation, opening and closing, with an in-browser demo
+- **[Real-time object detection](https://github.com/Shrinkhal01/2023-Real-time-Object-Detection-using-TensorFlow-and-OpenCV)** (2023): boxes objects in a live webcam feed with a pre-trained SSD MobileNet v3
+
 ## Toolkit
 
 - **ML and vision**: Python, PyTorch, TensorFlow, scikit-learn, OpenCV, ONNX Runtime
 - **Systems**: Linux (Ubuntu, and RHEL with RHCSA training), Bash, Git, GitHub Actions
+
+<sub>Banner drawn as SVG in this repo, set in Geologica (SIL Open Font License, see <a href="assets/LICENSE-Geologica.txt">assets/LICENSE-Geologica.txt</a>).</sub>
