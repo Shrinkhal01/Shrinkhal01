@@ -15,7 +15,7 @@ Based in Karnataka, from Dehradun. Open to early-career computer vision and mach
 |:--|:--|:--|:--|
 | **[Lung nodule detection](https://github.com/Shrinkhal01/2026-lung-nodule-detection)** | Finds nodules in full chest CT scans | **CPM 0.823** (95% CI 0.767 to 0.868). **83.6%** found at 1 false alarm per scan, on **135 unseen scans**, test set opened once | 3 to 6 mm nodules: 63% |
 | **[Hybrid explainable AI](https://github.com/Shrinkhal01/Hybrid-Explainable-AI-for-Pulmonary-Nodule-Malignancy-Classification-using-CT-Patches)** | Predicts whether radiologists rated a nodule malignant | **0.901 AUC** from the CT image alone. **Caught a label leak**: a Random Forest's 0.942 fell to 0.666 without it | Heat maps land on the nodule about half the time |
-| **[Accident detection](https://github.com/Shrinkhal01/2024-ML-Public-version)** (BTech, 2024) | Flags accident frames in video and sends an alert | About **82%** accuracy | |
+| **[Accident detection](https://github.com/Shrinkhal01/2024-ML-Public-version)**  | Flags accident frames in video and sends an alert | About **82%** accuracy | |
 
 Every number above comes from a script in its repo.
 
