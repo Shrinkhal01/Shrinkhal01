@@ -71,7 +71,7 @@ It sees the screen, listens, and helps by voice: it gives hints while you write 
 ## More projects
 
 - **[Morphology on brain MRI](https://github.com/Shrinkhal01/2026-Medical-Image-Morphological-Processing-Using-Brain-MRI)**: Otsu threshold, erosion, dilation, opening and closing, with an in-browser demo
-- **[Accident detection](https://github.com/Shrinkhal01/2024-ML-Public-version)** (2024): flags accident frames in video and emails an alert. 88% on 92 test frames, but those come from the same videos as the training frames, so accuracy on new videos is **not measured yet**
+- **[Accident detection](https://github.com/Shrinkhal01/2024-ML-Public-version)** (2024): flags accident frames in video. Tested again in 2026, it scores **84%** when frames of one video are in both training and test, but **47%** on new videos, which is no better than guessing. The repo shows how I found the leak
 - **[Real-time object detection](https://github.com/Shrinkhal01/2023-Real-time-Object-Detection-using-TensorFlow-and-OpenCV)** (2023): boxes objects in a live webcam feed with a pre-trained SSD MobileNet v3
 
 <sub>Banner and skills drawn as SVG in this repo, set in Geologica (SIL Open Font License, <a href="assets/LICENSE-Geologica.txt">licence</a>). Logos from Simple Icons (CC0).</sub>
