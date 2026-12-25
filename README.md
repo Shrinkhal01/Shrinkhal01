@@ -15,7 +15,6 @@ Based in Karnataka, from Dehradun. Open to early-career computer vision and mach
 |:--|:--|:--|:--|
 | **[Lung nodule detection](https://github.com/Shrinkhal01/2026-lung-nodule-detection)** | Finds nodules in full chest CT scans | **CPM 0.823** (95% CI 0.767 to 0.868). **83.6%** found at 1 false alarm per scan, on **135 unseen scans**, test set opened once | 3 to 6 mm nodules: 63% |
 | **[Hybrid explainable AI](https://github.com/Shrinkhal01/Hybrid-Explainable-AI-for-Pulmonary-Nodule-Malignancy-Classification-using-CT-Patches)** | Predicts whether radiologists rated a nodule malignant | **0.901 AUC** from the CT image alone. **Caught a label leak**: a Random Forest's 0.942 fell to 0.666 without it | Heat maps land on the nodule about half the time |
-| **[Accident detection](https://github.com/Shrinkhal01/2024-ML-Public-version)**  | Flags accident frames in video and sends an alert | About **82%** accuracy | |
 
 Every number above comes from a script in its repo.
 
@@ -42,6 +41,13 @@ A 3D ResNet-18 fused with a tabular model, against a Random Forest, 5 seeds each
 
 <sub>Images: real LIDC-IDRI test cases (CC BY 3.0), good and bad. Research prototypes, not medical devices. Layer-by-layer diagrams on <a href="https://shrinkhal.in/work.html">shrinkhal.in/work</a>.</sub>
 
+### [desk-mentor](https://github.com/Shrinkhal01/desk-mentor): a voice assistant for the Mac
+
+<a href="https://github.com/Shrinkhal01/desk-mentor"><img src="https://raw.githubusercontent.com/Shrinkhal01/desk-mentor/main/docs/look.png" width="100%" alt="The desk-mentor eye in three states: thinking, opening Notes, and giving a hint about a line of code"/></a>
+
+It sees the screen, listens, and helps by voice: it gives hints while you write code, or opens apps and types for you. Risky steps wait for a click on **Confirm**. Over 230 automated tests. Built with Claude as a coding assistant.<br/>
+<code>Python</code> <code>Whisper</code> <code>Gemini or Claude</code> <code>macOS</code>
+
 ## Skills
 
 <picture>
@@ -65,6 +71,7 @@ A 3D ResNet-18 fused with a tabular model, against a Random Forest, 5 seeds each
 ## More projects
 
 - **[Morphology on brain MRI](https://github.com/Shrinkhal01/2026-Medical-Image-Morphological-Processing-Using-Brain-MRI)**: Otsu threshold, erosion, dilation, opening and closing, with an in-browser demo
+- **[Accident detection](https://github.com/Shrinkhal01/2024-ML-Public-version)** (2024): flags accident frames in video and emails an alert. 88% on 92 test frames, but those come from the same videos as the training frames, so accuracy on new videos is **not measured yet**
 - **[Real-time object detection](https://github.com/Shrinkhal01/2023-Real-time-Object-Detection-using-TensorFlow-and-OpenCV)** (2023): boxes objects in a live webcam feed with a pre-trained SSD MobileNet v3
 
 <sub>Banner and skills drawn as SVG in this repo, set in Geologica (SIL Open Font License, <a href="assets/LICENSE-Geologica.txt">licence</a>). Logos from Simple Icons (CC0).</sub>
