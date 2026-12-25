@@ -66,7 +66,7 @@ It sees the screen, listens, and helps by voice: it gives hints while you write 
 ## Right now
 
 - Tiny object detection in aerial images, where most objects are only a few pixels wide
-- Running detectors on the device itself: ONNX models in the browser, timed per stage
+- Running detectors on the device itself: **[try YOLOX-Nano in your browser](https://shrinkhal.in/darkroom/)**, 3.5 MB, timed on your own machine. No photo at hand? Press "Try a coffee cup"
 
 ## Open source
 
