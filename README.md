@@ -6,7 +6,7 @@
 <p align="center">
 <b><a href="https://shrinkhal.in">shrinkhal.in</a></b> &nbsp;|&nbsp; <a href="https://linkedin.com/in/shrinkhal-02761a2b0">LinkedIn</a> &nbsp;|&nbsp; <a href="mailto:me@shrinkhal.in">me@shrinkhal.in</a>
 <br/>
-Based in Karnataka, from Dehradun. Open to early-career computer vision and machine learning roles.
+Based in Karnataka, from Dehradun. Open to early-career computer vision and machine learning roles in Bengaluru, Hyderabad or remote.
 </p>
 
 ## In 10 seconds
@@ -68,9 +68,14 @@ It sees the screen, listens, and helps by voice: it gives hints while you write 
 - Tiny object detection in aerial images, where most objects are only a few pixels wide
 - Running detectors on the device itself: ONNX models in the browser, timed per stage
 
+## Open source
+
+- **[napari](https://github.com/napari/napari/pull/10043)** (image viewer): an example that compares edge detection filters, under review
+- **[PyVista](https://github.com/pyvista/pyvista/pull/9607)** (3D visualization): an example for the measurement widget, under review
+
 ## More projects
 
-- **[Morphology on brain MRI](https://github.com/Shrinkhal01/2026-Medical-Image-Morphological-Processing-Using-Brain-MRI)**: Otsu threshold, erosion, dilation, opening and closing, with an in-browser demo
+- **[Morphology on brain MRI](https://github.com/Shrinkhal01/2026-Medical-Image-Morphological-Processing-Using-Brain-MRI)**: Otsu threshold, erosion, dilation, opening and closing, with a [demo in your browser](https://shrinkhal.in/projects/morphology-brain-mri.html)
 - **[Real-time object detection](https://github.com/Shrinkhal01/2023-Real-time-Object-Detection-using-TensorFlow-and-OpenCV)** (2023): boxes objects in a live webcam feed with a pre-trained SSD MobileNet v3
 
 <sub>Banner and skills drawn as SVG in this repo, set in Geologica (SIL Open Font License, <a href="assets/LICENSE-Geologica.txt">licence</a>). Logos from Simple Icons (CC0).</sub>
