@@ -6,7 +6,7 @@
 <p align="center">
 <b><a href="https://shrinkhal.in">shrinkhal.in</a></b> &nbsp;|&nbsp; <a href="https://linkedin.com/in/shrinkhal-02761a2b0">LinkedIn</a> &nbsp;|&nbsp; <a href="mailto:me@shrinkhal.in">me@shrinkhal.in</a>
 <br/>
-Based in Karnataka, from Dehradun. Open to early-career computer vision and machine learning roles.
+Based in Karnataka, from Dehradun. Open to early-career computer vision and machine learning roles in Bengaluru, Hyderabad or remote.
 </p>
 
 ## In 10 seconds
@@ -67,6 +67,11 @@ It sees the screen, listens, and helps by voice: it gives hints while you write 
 
 - Tiny object detection in aerial images, where most objects are only a few pixels wide
 - Running detectors on the device itself: ONNX models in the browser, timed per stage
+
+## Open source
+
+- **[napari](https://github.com/napari/napari/pull/10043)** (image viewer): an example that compares edge detection filters, under review
+- **[PyVista](https://github.com/pyvista/pyvista/pull/9607)** (3D visualization): an example for the measurement widget, under review
 
 ## More projects
 
