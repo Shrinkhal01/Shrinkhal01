@@ -65,8 +65,7 @@ It sees the screen, listens, and helps by voice: it gives hints while you write 
 
 ## Right now
 
-- Tiny object detection in aerial images, where most objects are only a few pixels wide
-- Running detectors on the device itself: ONNX models in the browser, timed per stage
+- **[SkyDots](https://github.com/Shrinkhal01/skydots)**: finding tiny objects in drone photos. Phase 1 of 6: a small ready-made model on tiles scores 18.9 AP50, against 15.8 for a bigger one looking once, in about the same time (validation set)
 
 ## Open source
 
